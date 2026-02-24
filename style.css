@@ -1,0 +1,12 @@
+body { 
+    background-image: url(assets/walpaper2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+
+img {
+    height: 200px;
+    border: 5px solid white;
+    border-radius: 50px;
+}
